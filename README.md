@@ -1,3 +1,19 @@
+## Foreword
+
+This is a [Google's Antigravity Development Tool](https://antigravity.google/) test.
+
+Initial prompt:
+```
+I want to build a webapp using the supported frameworks and keeping it simple. It should be portable to both android and ios eventually if I want to but will be used as a website for now. The aim is, you give your coordinates and it uses flight api's to find which plan in within (x) radius of you to see what flight it is. The idea is from a user point of view is: I hear a plane, I should be able to look at the app quickly and see where it's going, where it came from, is it late, and where it is in the sky in relation to the coordinate you inputted. So it will say something like "approx 200 North East". Go
+```
+
+Many confirmations, blunders and begging for it to continue as it stopped randomly but eventually got it to work. Its ability to launch the browser and test features is incredible! A few extra prompts at the end to get it to format visuals, but functionally it worked great!
+
+Sample picture:
+<img width="924" height="1130" alt="image" src="https://github.com/user-attachments/assets/ca9bbd53-a37a-4c01-8e7d-4bb8db193451" />
+
+---
+
 # Flight Above You ✈️
 
 A simple, beautiful web application that tells you what flights are flying over your head right now. It shows you where they are coming from, where they are going, and if they are approaching or flying away from you.
@@ -109,3 +125,4 @@ If you are curious, this app is built with:
 - **TailwindCSS**: For the styling.
 - **OpenSky Network API**: For live flight positions.
 - **ADSBdb API**: For flight route data.
+
